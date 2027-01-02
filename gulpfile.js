@@ -121,7 +121,7 @@ function html(cb) {
 
 // Process image files: copy from src to dst
 function images(cb) {
-    gulp.src(config.paths.src.images)
+    gulp.src(config.paths.src.images, { encoding: false })
         .pipe(gulp.dest(config.paths.dist.images))
     cb()
 }
@@ -138,7 +138,7 @@ function templates(cb) {
 function styles(cb) {
     gulp.src(config.paths.src.styles)
         .pipe(gulp_postcss([
-            require('tailwindcss'),
+            require('@tailwindcss/postcss'),
             require('autoprefixer'),
         ]))
         .pipe(gulp.dest(config.paths.dist.styles))

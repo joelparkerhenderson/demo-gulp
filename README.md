@@ -19,13 +19,21 @@ npm install --save-dev gulp
 npm install --save-dev gulp-concat
 npm install --save-dev gulp-mustache
 npm install --save-dev gulp-postcss
+npm install --save-dev postcss
 npm install --save-dev tailwindcss
+npm install --save-dev @tailwindcss/postcss
 npm install --save-dev autoprefixer
 npm install --save-dev pino
 ```
 
 The clearest way to see wha the demo does is to read the [`gulpfile.js`](gulpfile.js)
 
+
+## Test
+
+```sh
+npm test
+```
 
 ## Usage
 
